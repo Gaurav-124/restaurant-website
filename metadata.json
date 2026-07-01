@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Website",
+  "description": "A highly polished restaurant website with scroll animations, interactive menu, table booking, and a seamless multi-step checkout process for online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
